@@ -24,16 +24,19 @@
 
 @layer components {
   .toc-block {
-    @apply my-8 p-5 bg-zen-50 border border-zen-200 rounded-xl;
+    @apply my-8 bg-white border border-zen-200 rounded-xl shadow-sm overflow-hidden;
   }
   .toc-title {
-    @apply text-xs font-semibold text-zen-700 uppercase tracking-widest mb-3;
+    @apply text-xs font-bold text-white uppercase tracking-widest px-5 py-3 bg-zen-800;
   }
   .toc-list {
-    @apply pl-5 space-y-1.5 list-decimal;
+    @apply pl-8 pr-5 py-4 space-y-2 list-decimal;
   }
-  .toc-list a:hover {
-    @apply underline;
+  .toc-list li {
+    @apply text-sm text-zen-800;
+  }
+  .toc-list a {
+    @apply text-zen-700 font-medium no-underline hover:text-zen-900 hover:underline transition-colors;
   }
   .cta-block {
     @apply my-10 p-7 bg-coral-50 border border-coral-200 rounded-2xl text-center flex flex-col items-center gap-5;

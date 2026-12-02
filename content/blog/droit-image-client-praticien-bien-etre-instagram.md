@@ -1,6 +1,6 @@
 ---
-title: "Publier des photos de clients sur Instagram : le droit à l'image pour les praticiens bien-être"
-description: "Peut-on publier des photos ou des témoignages de clients sur Instagram ou son site ? Ce que dit le droit à l'image, comment obtenir les autorisations nécessaires, et ce qui expose à des poursuites."
+title: "Droit à l'image et praticiens bien-être : ce que vous risquez à publier sans autorisation écrite"
+description: "Un accord oral ne suffit pas. Chaque photo de client publiée sans autorisation écrite expose à une mise en demeure et des dommages et intérêts (art. 9 Code civil). Ce que vous devez obtenir, comment le formaliser en 5 minutes, et ce qui se passe si vous ne le faites pas."
 date: "2026-09-21"
 slug: "droit-image-client-praticien-bien-etre-instagram"
 tags: ["Juridique", "Communication", "Réseaux sociaux"]

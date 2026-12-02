@@ -1,6 +1,6 @@
 ---
-title: "Masseur bien-être ou kinésithérapeute : quelle est la différence légale ?"
-description: "Masseur bien-être et masseur-kinésithérapeute : deux réalités très différentes aux yeux de la loi. Ce que chaque titre permet, ce qu'il interdit, et pourquoi la confusion expose les praticiens non médicaux à de vrais risques."
+title: "Masseur bien-être et kiné : ce que la loi distingue (et ce que vous risquez à confondre les deux)"
+description: "Le titre de kiné est protégé pénalement. Un masseur bien-être qui utilise le mauvais vocabulaire s'expose à une usurpation de titre ou une pratique commerciale trompeuse. Ce que la loi autorise, ce qu'elle interdit, et comment se présenter sans risque."
 date: "2026-10-05"
 slug: "masseur-bien-etre-kinesitherapeute-difference-legale"
 tags: ["Massage", "Juridique", "Conformité"]
@@ -40,6 +40,36 @@ Un masseur bien-être qui décrit ses séances avec les termes d'un kinésithér
 
 Ces formulations appartiennent au champ médical. Employées par un praticien non médical, elles peuvent constituer une pratique commerciale trompeuse au sens des articles L.121-2 et suivants du Code de la consommation, et, dans les cas les plus graves, un exercice illégal de la médecine ou de la masso-kinésithérapie.
 
+## Les formulations qui posent problème : exemples précis
+
+La DGCCRF surveille le vocabulaire utilisé sur les sites des praticiens bien-être. Voici les formulations qui créent un risque réel, et leurs alternatives.
+
+**"Massage thérapeutique"** est la formulation la plus courante et la plus risquée. Le mot "thérapeutique" place l'acte dans le champ médical. Un masseur bien-être ne pratique pas d'actes thérapeutiques au sens du Code de la santé publique. L'alternative : "massage de bien-être", "massage de relaxation", "massage de détente".
+
+**"Traitement des douleurs"** ou "traitement des tensions"  est une formulation médicale. Elle implique un diagnostic et une prise en charge thérapeutique que seuls les professionnels de santé peuvent prétendre assurer. L'alternative : "pour relâcher les tensions musculaires liées au stress", "pour accompagner la récupération physique après l'effort".
+
+**"Rééducation"**, même partielle, même associée à "bien-être", renvoie à un acte réservé aux masseurs-kinésithérapeutes. Ne jamais l'utiliser.
+
+**"Soin"** au sens médical pose parfois problème selon le contexte. "Soin du corps" ou "soin beauté" restent acceptables dans le registre esthétique. "Soin thérapeutique" ou "soin pour soulager" basculent vers le champ médical.
+
+**"Drainage lymphatique"** est un acte de kinésithérapie lorsqu'il est présenté à visée médicale. Un masseur bien-être peut proposer un massage favorisant la circulation et le relâchement, mais pas un "drainage lymphatique thérapeutique" ou "post-chirurgical".
+
+## Ce que dit la DGCCRF sur les praticiens bien-être
+
+La Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) conduit régulièrement des enquêtes sur les pratiques commerciales dans le secteur du bien-être.
+
+Ces contrôles portent en priorité sur les allégations de santé non justifiées, l'utilisation de titres réservés à des professionnels de santé, les promesses de résultats sur des pathologies identifiées, et la confusion volontaire entre accompagnement bien-être et acte médical.
+
+Un praticien contrôlé peut recevoir une mise en demeure de modifier ses supports de communication, puis, en cas de récidive ou de situation particulièrement trompeuse, une procédure devant le tribunal judiciaire ou correctionnel selon la gravité des faits.
+
+## Sur les réseaux sociaux : les mêmes règles s'appliquent
+
+Une publication Instagram, une story TikTok, une fiche Google Maps : tous ces supports font partie de votre communication commerciale au sens de la loi. Les règles sur les allégations et les titres s'y appliquent exactement comme sur votre site.
+
+Évitez donc les posts du type : "Massage thérapeutique pour vos douleurs de dos — prenez rendez-vous" ou "Je traite les contractures et les tensions chroniques". Ces formulations, sur un réseau social, exposent exactement comme sur un site internet.
+
+Ce qui protège sur les réseaux : décrire votre pratique dans les termes du bien-être, citer des sensations plutôt que des résultats médicaux, et ne jamais promettre de soulager une pathologie nommée.
+
 ## Comment se présenter clairement
 
 La clarté protège. Un masseur bien-être qui décrit précisément ce qu'il fait, dans le registre du bien-être et de la relaxation, ne crée pas de confusion et ne s'expose pas.
@@ -47,6 +77,16 @@ La clarté protège. Un masseur bien-être qui décrit précisément ce qu'il fa
 "Je propose des massages de relaxation pour les personnes qui cherchent à relâcher les tensions liées au stress ou à la fatigue" est juste, utile, et sans risque.
 
 "Je traite les douleurs musculaires et les tensions chroniques grâce au massage" positionne la prestation dans le champ médical, et crée un risque.
+
+Voici quelques reformulations directement utilisables :
+
+| Ce qui pose problème | Ce qui est sans risque |
+|---|---|
+| Massage thérapeutique | Massage de bien-être / de relaxation |
+| Traitement des douleurs | Accompagnement pour relâcher les tensions |
+| Rééducation par le massage | Massage de récupération / de détente musculaire |
+| Soin pour soulager les lombalgies | Massage pour les personnes fatiguées ou stressées |
+| Drainage lymphatique thérapeutique | Massage favorisant la circulation et le relâchement |
 
 [Analyser mes textes et créer mes posts →](/inscription)
 

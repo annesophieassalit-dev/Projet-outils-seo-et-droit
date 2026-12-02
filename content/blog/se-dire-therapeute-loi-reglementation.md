@@ -1,6 +1,6 @@
 ---
-title: "Peut-on se dire thérapeute sans diplôme reconnu ? Ce que la loi permet"
-description: "Le titre de thérapeute n'est pas un titre protégé en France. Mais tout n'est pas permis pour autant. Ce que la loi autorise, ce qui crée un risque juridique, et comment présenter son activité correctement."
+title: "Se dire thérapeute sans diplôme : légal en France, mais risqué selon comment vous l'utilisez"
+description: "Le titre de thérapeute n'est pas protégé par la loi — mais son usage peut quand même mener à des poursuites. Exercice illégal de la médecine, pratique commerciale trompeuse : où est la ligne selon le Code de la santé publique et le Code de la consommation."
 date: "2026-08-24"
 slug: "se-dire-therapeute-loi-reglementation"
 tags: ["Juridique", "Conformité", "Communication"]
