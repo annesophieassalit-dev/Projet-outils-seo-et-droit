@@ -118,11 +118,21 @@ export async function renderMarkdown(content: string): Promise<string> {
   // Insert TOC before the first H2 if 3+ sections
   if (headings.length >= 3) {
     const tocItems = headings
-      .map(({ id, text }) =>
-        `<li><a href="#${id}" style="color:#2f5e4e;text-decoration:none;">${text}</a></li>`
+      .map(({ id, text }, i) =>
+        `<li style="margin:0;padding:6px 0;border-bottom:1px solid #e6f0ea;list-style:none;display:flex;align-items:baseline;gap:10px;">` +
+        `<span style="min-width:20px;font-size:12px;font-weight:700;color:#4d776a;">${i + 1}.</span>` +
+        `<a href="#${id}" style="color:#244a3d;text-decoration:none;font-size:14px;font-weight:500;line-height:1.4;">${text}</a>` +
+        `</li>`
       )
       .join("");
-    const toc = `<nav class="toc-block not-prose" aria-label="Sommaire"><p class="toc-title">Sommaire</p><ol class="toc-list">${tocItems}</ol></nav>`;
+    const toc = (
+      `<nav aria-label="Sommaire" style="margin:2rem 0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);border:1px solid #c8ddd5;">` +
+      `<div style="background:#244a3d;padding:12px 20px;">` +
+      `<span style="color:#ffffff;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Sommaire</span>` +
+      `</div>` +
+      `<ol style="margin:0;padding:4px 20px 8px 20px;background:#ffffff;list-style:none;">${tocItems}</ol>` +
+      `</nav>`
+    );
     const firstH2 = html.indexOf("<h2");
     if (firstH2 > 0) {
       html = html.slice(0, firstH2) + toc + html.slice(firstH2);
