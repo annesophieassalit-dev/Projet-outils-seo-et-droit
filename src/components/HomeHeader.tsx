@@ -12,7 +12,7 @@ export default function HomeHeader() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         <Link href="/" className="flex flex-col leading-tight">
           <span className="font-bold text-xl text-zen-950">Visible &amp; Conforme</span>
-          <span className="text-[10px] text-gray-400 font-normal tracking-wide">par une juriste · pour publier sans risque</span>
+          <span className="text-[10px] text-gray-400 font-normal tracking-wide">créé par une juriste · pour une communication sereine</span>
         </Link>
 
         {/* Nav desktop */}
