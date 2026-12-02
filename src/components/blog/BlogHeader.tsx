@@ -10,8 +10,9 @@ export default function BlogHeader() {
   return (
     <header className="border-b border-gray-100 bg-white/95 backdrop-blur sticky top-0 z-50">
       <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="font-bold text-zen-950">
-          Visible &amp; Conforme
+        <Link href="/" className="flex flex-col leading-tight">
+          <span className="font-bold text-zen-950">Visible &amp; Conforme</span>
+          <span className="text-[10px] text-gray-400 font-normal tracking-wide hidden sm:block">créé par une juriste · pour une communication sereine</span>
         </Link>
 
         {/* Nav desktop */}
