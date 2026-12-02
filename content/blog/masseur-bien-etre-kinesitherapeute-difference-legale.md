@@ -80,13 +80,21 @@ La clarté protège. Un masseur bien-être qui décrit précisément ce qu'il fa
 
 Voici quelques reformulations directement utilisables :
 
-| Ce qui pose problème | Ce qui est sans risque |
-|---|---|
-| Massage thérapeutique | Massage de bien-être / de relaxation |
-| Traitement des douleurs | Accompagnement pour relâcher les tensions |
-| Rééducation par le massage | Massage de récupération / de détente musculaire |
-| Soin pour soulager les lombalgies | Massage pour les personnes fatiguées ou stressées |
-| Drainage lymphatique thérapeutique | Massage favorisant la circulation et le relâchement |
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:1rem 0;">
+<thead>
+<tr style="background:#e6f0ea;">
+<th style="text-align:left;padding:10px 14px;border:1px solid #a8c5b8;font-weight:600;color:#244a3d;">Ce qui pose problème</th>
+<th style="text-align:left;padding:10px 14px;border:1px solid #a8c5b8;font-weight:600;color:#244a3d;">Ce qui est sans risque</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Massage thérapeutique</td><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Massage de bien-être / de relaxation</td></tr>
+<tr style="background:#f9fafb;"><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Traitement des douleurs</td><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Accompagnement pour relâcher les tensions</td></tr>
+<tr><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Rééducation par le massage</td><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Massage de récupération / de détente musculaire</td></tr>
+<tr style="background:#f9fafb;"><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Soin pour soulager les lombalgies</td><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Massage pour les personnes fatiguées ou stressées</td></tr>
+<tr><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Drainage lymphatique thérapeutique</td><td style="padding:9px 14px;border:1px solid #c8ddd5;color:#374151;">Massage favorisant la circulation et le relâchement</td></tr>
+</tbody>
+</table>
 
 [Analyser mes textes et créer mes posts →](/inscription)
 
