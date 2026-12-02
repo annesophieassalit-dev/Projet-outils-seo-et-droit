@@ -796,7 +796,7 @@ export default function LandingPage() {
               </div>
               <div className="text-center lg:text-left">
                 <p className="text-white font-semibold text-sm leading-tight">Anne-Sophie Assalit</p>
-                <p className="text-zen-300 text-xs mt-1">Fondatrice de Visible &amp; Conforme</p>
+                <p className="text-zen-300 text-xs mt-1">Juriste · Fondatrice de Visible &amp; Conforme</p>
               </div>
             </div>
 
@@ -815,8 +815,8 @@ export default function LandingPage() {
                   D&apos;un côté, les textes de loi, les rapports DGCCRF, la jurisprudence. De l&apos;autre, les algorithmes Google, les fiches Google Business, les contenus qui convertissent.
                 </p>
                 <p className="text-zen-100/90">
-                  Ce que j&apos;ai constaté en analysant des dizaines de sites de praticiens : les professionnels du bien-être ne manquent pas de bonne volonté.
-                  Ils manquent d&apos;outils adaptés. Pas de formation juridique, pas de repères clairs sur ce qu&apos;ils peuvent ou ne peuvent pas écrire —
+                  Les professionnels du bien-être ne manquent pas de bonne volonté.
+                  Ils manquent d&apos;outils adaptés. Pas de repères clairs sur ce qu&apos;ils peuvent ou ne peuvent pas écrire —
                   et pourtant une vraie envie d&apos;être visibles, de trouver les bons mots, de communiquer sans s&apos;exposer.
                 </p>
                 <p className="text-white font-medium">
@@ -839,7 +839,7 @@ export default function LandingPage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-zen-950 mb-4">
               Des tarifs adaptés à votre activité
             </h2>
-            <p className="text-gray-600">Sans engagement · Résiliable à tout moment</p>
+            <p className="text-gray-600">3 posts gratuits · Plan Pro prochainement disponible</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -873,20 +873,19 @@ export default function LandingPage() {
             </div>
 
             {/* Pro */}
-            <div className="border-2 border-zen-700 rounded-2xl p-8 relative">
-              <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-zen-700 text-white text-xs px-3 py-1 rounded-full font-medium">
-                Accès complet
+            <div className="border-2 border-gray-200 rounded-2xl p-8 relative opacity-60">
+              <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gray-400 text-white text-xs px-3 py-1 rounded-full font-medium">
+                Prochainement
               </div>
               <h3 className="font-bold text-xl mb-1 flex items-center gap-2">
                 Pro
-                <Sparkles className="h-4 w-4 text-amber-500" />
+                <Sparkles className="h-4 w-4 text-amber-400" />
               </h3>
               <p className="text-gray-500 text-sm mb-4">Tous les outils, sans limite</p>
-              <div className="text-4xl font-bold mb-1">
-                19 €<span className="text-lg font-normal text-gray-500">/mois</span>
+              <div className="text-4xl font-bold mb-1 text-gray-400">
+                19 €<span className="text-lg font-normal text-gray-400">/mois</span>
               </div>
-              <p className="text-xs text-zen-600 font-medium mb-1">Essai 7 jours pour 1€</p>
-              <p className="text-xs text-gray-400 mb-6">Sans engagement · Résiliable à tout moment</p>
+              <p className="text-xs text-gray-400 mb-6">Bientôt disponible</p>
               <ul className="space-y-2.5 text-sm text-gray-600 mb-8">
                 {[
                   "Diagnostics site illimités",
@@ -897,18 +896,14 @@ export default function LandingPage() {
                   "Export PDF des rapports",
                 ].map((f) => (
                   <li key={f} className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-zen-600 shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-gray-400 shrink-0" />
                     {f}
                   </li>
                 ))}
               </ul>
-              <Link
-                href="/inscription"
-                className="block text-center bg-zen-700 text-white py-3 rounded-xl hover:bg-zen-800 transition-colors font-semibold"
-              >
-                Démarrer pour 1€
-              </Link>
-              <p className="text-center text-xs text-gray-400 mt-3">Puis 19€/mois · Résiliable avant renouvellement</p>
+              <div className="block text-center bg-gray-100 text-gray-400 py-3 rounded-xl font-semibold text-sm cursor-not-allowed">
+                Prochainement disponible
+              </div>
             </div>
           </div>
         </div>
@@ -958,7 +953,7 @@ export default function LandingPage() {
               },
               {
                 q: "L'accès est-il gratuit ?",
-                a: "Visible & Conforme propose 3 générations de posts gratuites, sans carte bancaire, dès la création de votre compte. Pour accéder aux diagnostics et à l'ensemble des fonctionnalités, l'essai est à 1€ pour 7 jours, puis 19€/mois. Résiliable à tout moment avant le renouvellement.",
+                a: "Visible & Conforme propose 3 générations de posts gratuites, sans carte bancaire, dès la création de votre compte. L'accès aux diagnostics et à l'ensemble des fonctionnalités sera disponible prochainement.",
               },
             ].map((item) => (
               <details
@@ -986,7 +981,7 @@ export default function LandingPage() {
             Identifiez ce qui peut vous exposer
           </h2>
           <p className="text-coral-100 mb-8 text-lg">
-            3 posts gratuits sans carte bancaire. Puis 1€ pour 7 jours d&apos;accès complet.
+            3 posts gratuits sans carte bancaire.
             Découvrez en 2 minutes les zones de risque de votre site.
           </p>
           <Link
@@ -997,7 +992,7 @@ export default function LandingPage() {
             <ArrowRight className="h-5 w-5" />
           </Link>
           <p className="text-coral-200 text-sm mt-5">
-            Sans carte bancaire · Puis 1€ pour 7 jours · 19€/mois ensuite
+            Sans carte bancaire · Accès immédiat · 3 posts inclus
           </p>
         </div>
       </section>
