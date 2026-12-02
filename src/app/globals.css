@@ -22,6 +22,24 @@
   }
 }
 
+@layer base {
+  .prose table {
+    @apply w-full text-sm border-collapse my-6;
+  }
+  .prose thead {
+    @apply bg-zen-50;
+  }
+  .prose th {
+    @apply text-left font-semibold text-zen-800 px-4 py-2.5 border border-zen-200 text-sm;
+  }
+  .prose td {
+    @apply px-4 py-2.5 border border-zen-200 text-gray-700 align-top;
+  }
+  .prose tbody tr:nth-child(even) {
+    @apply bg-gray-50;
+  }
+}
+
 @layer components {
   .toc-block {
     @apply my-8 bg-white border border-zen-200 rounded-xl shadow-sm overflow-hidden;

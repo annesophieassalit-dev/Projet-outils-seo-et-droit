@@ -3,6 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import { remark } from "remark";
 import remarkHtml from "remark-html";
+import remarkGfm from "remark-gfm";
 
 const BLOG_DIR = path.join(process.cwd(), "content/blog");
 
@@ -59,7 +60,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
 }
 
 export async function renderMarkdown(content: string): Promise<string> {
-  const result = await remark().use(remarkHtml, { sanitize: false }).process(content);
+  const result = await remark().use(remarkGfm).use(remarkHtml, { sanitize: false }).process(content);
 
   // Add IDs to H2 headings and collect for TOC
   const headings: { id: string; text: string }[] = [];
